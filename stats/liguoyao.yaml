@@ -1,5 +1,5 @@
 username: liguoyao
-updatedAt: 2026-11-27T09:30:12.280Z
+updatedAt: 2026-11-30T07:25:24.813Z
 skills:
   teamai:
     count: 8
@@ -11,11 +11,11 @@ skills:
     count: 3
     lastUsed: 2026-11-26T08:06:14.924Z
 interventions:
-  sessions: 20
+  sessions: 21
   interrupt: 0
   toolReject: 0
   correction: 1
-prompts: 86
+prompts: 87
 tokens:
   input: 657766
   output: 67721
@@ -23,11 +23,11 @@ tokens:
   cacheCreation: 0
 attended:
   interventions:
-    sessions: 20
+    sessions: 21
     interrupt: 0
     toolReject: 0
     correction: 1
-  prompts: 86
+  prompts: 87
   tokens:
     input: 657766
     output: 67721
@@ -66,6 +66,16 @@ attended:
       costMicros: 0
       cacheReadTokens: 20852480
       cacheEligibleInputTokens: 21184521
+    2026-11-27:
+      sessionsEnded: 1
+      sessionsSucceeded: 1
+      promptTurns: 1
+      durationMs: 102892
+      sessionsCorrected: 0
+      pricedRequests: 0
+      costMicros: 0
+      cacheReadTokens: 0
+      cacheEligibleInputTokens: 0
 daily:
   2026-11-24:
     sessionsEnded: 4
@@ -99,10 +109,20 @@ daily:
     costMicros: 0
     cacheReadTokens: 20852480
     cacheEligibleInputTokens: 21184521
+  2026-11-27:
+    sessionsEnded: 1
+    sessionsSucceeded: 1
+    promptTurns: 1
+    durationMs: 102892
+    sessionsCorrected: 0
+    pricedRequests: 0
+    costMicros: 0
+    cacheReadTokens: 0
+    cacheEligibleInputTokens: 0
 outcomes:
   attended:
     none:
-      sessions: 8
+      sessions: 9
       tokens:
         input: 272138
         output: 32798
