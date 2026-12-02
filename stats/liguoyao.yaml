@@ -1,5 +1,5 @@
 username: liguoyao
-updatedAt: 2026-12-01T01:49:23.019Z
+updatedAt: 2026-12-02T02:42:54.305Z
 skills:
   teamai:
     count: 9
@@ -11,11 +11,11 @@ skills:
     count: 3
     lastUsed: 2026-11-26T08:06:14.924Z
 interventions:
-  sessions: 22
+  sessions: 24
   interrupt: 0
   toolReject: 0
   correction: 2
-prompts: 132
+prompts: 134
 tokens:
   input: 872870
   output: 98623
@@ -23,11 +23,11 @@ tokens:
   cacheCreation: 0
 attended:
   interventions:
-    sessions: 22
+    sessions: 24
     interrupt: 0
     toolReject: 0
     correction: 2
-  prompts: 132
+  prompts: 134
   tokens:
     input: 872870
     output: 98623
@@ -46,10 +46,10 @@ attended:
       cacheEligibleInputTokens: 3171542
       priceVersion: litellm-2026-10-31-b264711
     2026-11-25:
-      sessionsEnded: 5
-      sessionsSucceeded: 5
-      promptTurns: 18
-      durationMs: 1627079
+      sessionsEnded: 6
+      sessionsSucceeded: 6
+      promptTurns: 19
+      durationMs: 1656704
       sessionsCorrected: 0
       pricedRequests: 7
       costMicros: 118599
@@ -100,10 +100,10 @@ daily:
     cacheEligibleInputTokens: 3171542
     priceVersion: litellm-2026-10-31-b264711
   2026-11-25:
-    sessionsEnded: 5
-    sessionsSucceeded: 5
-    promptTurns: 18
-    durationMs: 1627079
+    sessionsEnded: 6
+    sessionsSucceeded: 6
+    promptTurns: 19
+    durationMs: 1656704
     sessionsCorrected: 0
     pricedRequests: 7
     costMicros: 118599
@@ -144,10 +144,10 @@ daily:
 outcomes:
   attended:
     none:
-      sessions: 10
+      sessions: 12
       tokens:
-        input: 487242
-        output: 63700
+        input: 543209
+        output: 64603
       interventions: 1
 workflows:
   runs: 4
